@@ -1,0 +1,18 @@
+{
+  "approval": {
+    "dangerousCommandsDefault": true,
+    "noteRequired": true,
+    "env": {
+      "allowDangerousVar": "SAFE_EXEC_ALLOW_DANGEROUS",
+      "approvalNoteVar": "SAFE_EXEC_APPROVAL_NOTE"
+    }
+  },
+  "publish": {
+    "enableRedaction": true,
+    "maxMaskLevels": "standard"
+  },
+  "externalInput": {
+    "defaultTrusted": false,
+    "validateWebSource": true
+  }
+}
